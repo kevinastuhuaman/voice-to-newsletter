@@ -7,9 +7,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/AWS_SES-DD344C?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS SES">
+  <img src="https://img.shields.io/badge/AWS_SES-DD344C?style=for-the-badge" alt="AWS SES">
   <img src="https://img.shields.io/badge/Ghost-15171A?style=for-the-badge&logo=ghost&logoColor=white" alt="Ghost">
-  <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Whisper">
+  <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge" alt="Whisper">
 </p>
 
 A pipeline that turns a voice memo into a fully published Ghost newsletter in 3 minutes. Records audio, transcribes with Whisper, Claude structures it into newsletter format, Ghost API publishes, and email sends via a custom Mailgun-to-SES proxy built during a cost migration. End-to-end, voice to inbox.
